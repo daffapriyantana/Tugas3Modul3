@@ -11,7 +11,7 @@ public class MainApp {
         emp.setEmployeeName("Budi Santoso");
         emp.setBaseSalary(4000000);
         emp.setOvertimeHours(10);
-
+        emp.setPerformanceBonus(15); // ✅ fitur baru (bonus 15%)
 
         emp.displaySalaryInfo();
     }
